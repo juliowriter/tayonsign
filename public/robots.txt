@@ -1,0 +1,50 @@
+# TayonSign by Tayon: public pages are open to search engines and AI assistants.
+# Documents, signing links and verification results are private and never indexed.
+User-agent: *
+Allow: /
+Disallow: /e/
+Disallow: /s/
+Disallow: /d/
+Disallow: /documents
+Disallow: /templates
+Disallow: /verify/
+Disallow: /report/
+Disallow: /unsubscribe/
+Disallow: /sender/
+Disallow: /account
+Disallow: /admin
+Disallow: /livewire/
+Disallow: /locale/
+
+# AI search and assistants (named explicitly so zone-level defaults don't shadow them)
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: Applebot
+User-agent: Bingbot
+User-agent: meta-externalagent
+User-agent: xAI-Bot
+User-agent: CCBot
+Allow: /
+Disallow: /e/
+Disallow: /s/
+Disallow: /d/
+Disallow: /documents
+Disallow: /templates
+Disallow: /verify/
+Disallow: /report/
+Disallow: /unsubscribe/
+Disallow: /sender/
+Disallow: /account
+Disallow: /admin
+Disallow: /livewire/
+Disallow: /locale/
+
+Sitemap: https://sign.tayon.app/sitemap.xml

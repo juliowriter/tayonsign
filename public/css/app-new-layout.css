@@ -1,0 +1,1563 @@
+
+:root {
+    --table-th-color: #333333;
+    --table-tr-color: #808080;
+    --table-icon-color: #808080;
+}
+
+::placeholder {
+    color: #999 !important; /* Cor cinza */
+}
+
+/* Remake Bootstrap v5 Gap */
+
+.gap-0 {
+    gap: 0;
+}
+
+.gap-1 {
+    gap: .25rem;
+}
+
+.gap-2 {
+    gap: .5rem;
+}
+
+.gap-3 {
+    gap: .75rem;
+}
+
+.gap-4 {
+    gap: 1.5rem;
+}
+
+.gap-5 {
+    gap: 3rem;
+}
+
+.beta-badge {
+    padding: 1px 5px;
+    border: 1px solid #fff;
+    border-radius: 6px;
+    font-size: 10px;
+    margin-left: 0.5rem;
+}
+
+body {
+    max-width: 100vw;
+    max-height: 100vh;
+    overflow: hidden;
+}
+
+.inner-page-wrapper {
+    max-height: 100vh;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+.page-content-tab {
+    margin-top: 0 !important;
+    width: 100% !important;
+}
+
+.inner-page-wrapper {
+    display: flex;
+    flex-direction: column;
+    width: 89vw;
+    flex: 1;
+}
+
+@media (max-width: 992px) {
+    .inner-page-wrapper {
+        width: 100vw;
+    }
+}
+
+
+/* tables and dropdows */
+
+.table th {
+    color: var(--table-th-color);
+    font-size: 0.75rem !important;
+}
+
+.table tr {
+    color: var(--table-tr-color);
+}
+
+.form-check-label,
+input.form-control::placeholder,
+.dropdown-toggle span,
+.dropdown-toggle {
+    color: #333333;
+}
+
+input.form-control:focus {
+    border: 2.5px solid #dedede;
+}
+
+.dropdown-toggle:focus {
+    outline: 2.5px solid #dedede;
+}
+
+
+/* icons */
+
+.dropdown-toggle i.fas.fa-chevron-down {
+    right: 10px !important;
+}
+
+.mdi.mdi-eraser {
+    font-size: 19px;
+}
+
+#cleanFilters.border {
+    border: none;
+}
+
+.navbar-custom i,
+.navbar-custom i.fas,
+.navbar-custom i.mdi,
+table i.fas,
+table i.mdi,
+.dropdown-item i.mdi,
+.dropdown-item i.fas,
+.dropdown-item i,
+.button-menu-mobile {
+    color: var(--table-icon-color) !important;
+}
+
+#box__tayon-calendar .row:nth-child(1) {
+    margin-bottom: 1rem;
+}
+
+
+/* .badge {
+    max-width: 150px !important;
+    width: max-content !important;
+    padding: 0.25rem 0.5rem !important;
+    text-wrap: wrap;
+    line-height: 1.2 !important;
+} */
+
+.clear-filter-icon {
+    cursor: pointer;
+    color: #333333;
+    background-color: #f1f5fa;
+    border-radius: 0.25rem;
+    padding: 0.25rem 0.75rem 0.25rem 0.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.25rem;
+    font-size: 0.75rem;
+}
+
+.clear-filter-icon:active {
+    transform: translateY(-5px);
+    transition: transform 0.1s ease;
+}
+
+.clear-filter-icon {
+    transition: transform 0.1s ease;
+}
+
+.tooltipTayon #cleanFilters,
+.tooltipTayon button {
+    border: transparent !important;
+}
+
+
+/* bootstrap cards */
+
+.lead-card .card-header {
+    border: none !important;
+}
+
+.card,
+.card-header {
+    border-radius: 0.75rem !important;
+}
+
+.card-header {
+    border-bottom-left-radius: 0 !important;
+    border-bottom-right-radius: 0 !important;
+}
+
+.card-header.card-header-partner-dashboard {
+    border-bottom-left-radius: 0 !important;
+    border-bottom-right-radius: 0 !important;
+    padding-bottom: 0.75rem;
+}
+
+.card-header .row {
+    margin-top: 0.75rem;
+}
+
+
+/* .card-header {
+    padding-bottom: 0;
+} */
+
+.card-footer {
+    background-color: transparent !important;
+    border-top: 0 !important;
+}
+
+
+/* .card-body .card-footer {
+    padding: 0;
+} */
+
+.modal-body .card-footer {
+    padding: 0 !important;
+    margin-bottom: 0 !important;
+}
+
+
+/* .card {
+    margin: 0 !important;
+} */
+
+
+/* login screen */
+
+.account-body .auth-card .auth-logo-box {
+    text-align: center;
+    top: 0;
+    position: initial;
+}
+
+.account-body .auth-card .auth-logo-box .auth-logo {
+    border-radius: 0;
+    background-color: transparent;
+    box-shadow: none;
+    padding: 0;
+}
+
+.auth-logo {
+    height: 65px;
+}
+
+.auth-logo-box .auth-form .auth-form-icon,
+.auth-logo-box .auth-form .auth-form-icon input {
+    border-radius: 0.75rem;
+}
+
+
+/* buttons */
+
+.alert.alert-outline-warning {
+    margin-top: 0.75rem;
+}
+
+/* Same washed-out contextual palette as the buttons below: the vendored
+   bootstrap build pairs near-white alert text (#f7fefc, #fbfbfd, #fffbf7)
+   with mid-tone fills, landing around 1.7:1. Darkened to WCAG AA. */
+
+.alert.alert-success {
+    background-color: #157f68;
+    border-color: #157f68;
+    color: #fff;
+}
+
+.alert.alert-info {
+    background-color: #5a6b9e;
+    border-color: #5a6b9e;
+    color: #fff;
+}
+
+.alert.alert-danger {
+    background-color: #cf3742;
+    border-color: #cf3742;
+    color: #fff;
+}
+
+.alert.alert-warning {
+    background-color: #ff9f43;
+    border-color: #ff9f43;
+    color: #4a2c00;
+    border-radius: 0.75rem !important;
+}
+
+/* The dismiss "x" inherits the alert colour but keeps bootstrap's white
+   text-shadow and 50% opacity, which erases it on the darker fills. */
+.alert.alert-success .close,
+.alert.alert-info .close,
+.alert.alert-danger .close,
+.alert.alert-warning .close {
+    text-shadow: none;
+    opacity: 0.85;
+}
+
+.alert.alert-success .alert-link,
+.alert.alert-info .alert-link,
+.alert.alert-danger .alert-link {
+    color: #fff;
+    text-decoration: underline;
+}
+
+.alert.alert-warning .alert-link {
+    color: #4a2c00;
+    text-decoration: underline;
+}
+
+/* `secondary` is NEUTRAL, and the AA pass above skipped it entirely.
+   ==========================================================================
+   The vendored bootstrap build ships $secondary as cyan #41cbd8, which put
+   every secondary variant below AA in light mode — measured, on white:
+
+       .alert-secondary  1.90   .badge-secondary  1.95   .bg-secondary  1.95
+       .text-secondary   1.95   .btn-outline-secondary   1.95
+       .btn-secondary    2.88  (the app's own #96989e, not the cyan)
+
+   The four contextual colours above were fixed by darkening the hue and
+   keeping the fill. That is the wrong move here, because secondary is not a
+   contextual colour — the dark theme already treats it as neutral
+   (app-dark-theme.css:118 sends .text-secondary to --app-muted, :250 sends
+   .btn-secondary to --app-surface), and .btn-secondary was already grey.
+   Light mode now agrees with dark instead of contradicting it.
+
+   Two greys, both AA on white: #6b6d75 as a fill (5.16:1 behind white text)
+   and #5c6270 as a foreground (6.11:1, and 5.58:1 on the #f1f5fa note).
+   ========================================================================== */
+
+/* A secondary alert is a neutral note, not a coloured one — same call as the
+   dark theme's neutral-alert rule (app-dark-theme.css:1129), which keeps
+   winning here at (0,3,1) and leaves dark mode as the recessed dark box. */
+.alert.alert-secondary {
+    background-color: #f1f5fa;
+    border-color: #dfe6f1;
+    color: #303e67;
+}
+
+.alert.alert-secondary .close {
+    text-shadow: none;
+    opacity: 0.85;
+    color: #303e67;
+}
+
+.alert.alert-secondary .alert-link {
+    color: #303e67;
+    text-decoration: underline;
+}
+
+/* Bootstrap sets .text-secondary with !important, so this must too. Both are
+   (0,1,0) and this sheet loads after bootstrap, so source order settles it.
+   body.wl-dark .text-secondary is (0,2,1) and still wins in dark mode. */
+.text-secondary {
+    color: #5c6270 !important;
+}
+
+.bg-secondary {
+    background-color: #6b6d75 !important;
+}
+
+/* Hover is not optional: bootstrap's :hover fills with the cyan and puts white
+   on it (1.95:1), so a base-only override looks right until you point at it. */
+.btn.btn-outline-secondary {
+    color: #5c6270;
+    border: 1px solid #b6bcc8 !important;
+}
+
+.btn.btn-outline-secondary:hover,
+.btn.btn-outline-secondary:focus {
+    background-color: #5e606a;
+    color: #fff;
+}
+
+/* The pressed state needs FIVE classes, not three. Bootstrap writes it as
+   `.btn-outline-secondary:not(:disabled):not(.disabled):active` — :not()
+   contributes its argument, so that is (0,4,0) and a plain
+   `.btn.btn-outline-secondary:active` (0,3,0) loses to it. Same arithmetic as
+   the a:hover trap in the theming notes, one level deeper:
+   the button reads correct at rest, correct on hover, and snaps back to the
+   1.95:1 cyan at the moment it is clicked. */
+.btn.btn-outline-secondary:not(:disabled):not(.disabled):active,
+.btn.btn-outline-secondary:not(:disabled):not(.disabled).active,
+.show > .btn.btn-outline-secondary.dropdown-toggle {
+    background-color: #55575f;
+    color: #fff;
+    border-color: #55575f !important;
+}
+
+/* Solid secondary: same three states, same reason. Bootstrap's hover/focus
+   fill is #29bcc9 (2.30:1) and its pressed fill #27b2bf (2.56:1). */
+.btn.btn-secondary:hover,
+.btn.btn-secondary:focus,
+.btn.btn-secondary.focus {
+    background-color: #5e606a;
+    color: #fff;
+}
+
+.btn.btn-secondary:not(:disabled):not(.disabled):active,
+.btn.btn-secondary:not(:disabled):not(.disabled).active,
+.show > .btn.btn-secondary.dropdown-toggle {
+    background-color: #55575f;
+    color: #fff;
+}
+
+/* Badges are only interactive when they are anchors, and bootstrap styles that
+   case at (0,2,1) — a bare `.badge.badge-secondary` (0,2,0) does not reach it. */
+a.badge.badge-secondary:hover,
+a.badge.badge-secondary:focus {
+    background-color: #5e606a;
+    color: #fff;
+}
+
+.btn,
+.btn-gradient-primary,
+.btn-gradient-info,
+.btn.btn-gradient-info,
+.btn.btn-gradient-info {
+    box-shadow: none !important;
+    border: none !important;
+    border-radius: 0.5rem !important;
+}
+
+.btn-block {
+    width: unset;
+}
+
+.btn.dropdown-toggle,
+.tooltipTayon #cleanFilters,
+.tooltipTayon button,
+#rowsPerPage {
+    border: 1px solid var(--main-color) !important;
+}
+
+label#rowsPerPage,
+#rowsPerPage {
+    font-size: unset;
+    border-radius: 0.5rem;
+    background-color: #fff;
+}
+
+.btn:hover,
+.btn-gradient-primary:hover,
+.btn-gradient-info:hover,
+.btn.btn-gradient-info:hover,
+.btn.btn-gradient-info:hover {
+    opacity: 0.9;
+    transition: opacity 0.3s ease-in;
+}
+
+
+
+.span-hover-effect:hover {
+    color: #303e67 !important;
+}
+
+.btn-gradient-primary {
+    background-color: var(--button-save-color) !important;
+}
+
+.btn-gradient-info {
+    background-color: var(--button-cancel-color) !important;
+}
+
+
+/* page "/email-sms-box" */
+
+#app-email-sms-box .btn-email,
+#app-email-sms-box .btn-sms {
+    min-width: 100%;
+}
+
+
+/* page "/logs" */
+
+#app-logs table i.mdi {
+    color: #ffffff !important;
+}
+
+
+/* schedule */
+
+.tab-calendar-list {
+    display: flex;
+    gap: 1rem;
+}
+
+.tab-calendar-list li {
+    border-radius: 0.5rem;
+}
+
+.tab-calendar-list .nav-link.active {
+    background-color: var(--button-save-color) !important;
+}
+
+.tab-calendar-list .nav-link {
+    border-color: 1px solid #edf0f5;
+    background-color: #edf0f5;
+}
+
+
+/****** navbar fix *******/
+
+.navbar-custom {
+    display: flex;
+    justify-content: space-between;
+}
+
+.navbar-custom ul {
+    display: flex;
+}
+
+.navbar-custom ul:nth-child(1) {
+    margin-left: 1rem;
+}
+
+.navbar-custom ul:nth-child(2) {
+    float: none !important;
+    margin-right: 1.25rem;
+}
+
+.page-content-tab {
+    padding: 0 0.5rem !important;
+}
+
+.card-body {
+    padding: 0.75rem !important;
+}
+
+@media (max-width: 992px) {
+    .card-body {
+        padding: 1.25rem !important;
+    }
+}
+
+
+/************ new sidebar menu ***********/
+
+:root {
+    --ico-size-s: 20px;
+    --ico-size-l: 26px;
+}
+
+.app-navbar-container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    min-width: 12rem;
+    background-color: #506ee4;
+}
+
+.app-navbar-logo-wrapper {
+    margin: 0.625rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.app-navbar-container ul {
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.app-navbar-container .menu-icon {
+    min-height: 50px;
+}
+
+.app-navbar-container .submenu-link {
+    margin-bottom: 0 !important;
+}
+
+.app-navbar-container .app-menu-item {
+    width: 100%;
+}
+
+.app-navbar-container a.menu-icon:hover {
+    background: rgba(0, 0, 0, 0.2);
+    opacity: 1;
+}
+
+.app-navbar-container a.menu-icon:hover .navbar-title {
+    opacity: 1;
+}
+
+.app-navbar-container a.menu-icon:hover i, .app-navbar-container a.menu-icon:hover .navbar-title h6{
+    opacity: 1 !important;
+}
+
+.app-navbar-container .active-menu-item a.menu-icon {
+    background: rgba(0, 0, 0, 0.2);
+}
+
+.app-navbar-container .app-submenu {
+    display: none;
+}
+
+.app-navbar-container .app-submenu.active {
+    background: rgba(0, 0, 0, 0.1);
+}
+
+.app-navbar-container .app-submenu-link:hover {
+    color: #ffffff;
+}
+
+.app-navbar-container .title-box .navbar-title {
+    margin-left: 1rem;
+    color: rgba(255, 255, 255, 1);
+    opacity: 0.88;
+}
+
+.app-navbar-container .title-box.active .navbar-title {
+    color: rgba(255, 255, 255, 1);
+    opacity: 1;
+}
+
+.app-navbar-container .fas,
+.app-navbar-container .mdi {
+    font-size: var(--ico-size-s);
+    color: #fff;
+}
+
+.app-navbar-container .mdi.mdi-help-circle,
+.app-navbar-container .mdi.mdi-bullhorn,
+.app-navbar-container .mdi.mdi-settings,
+.app-navbar-container .mdi.mdi-dots-horizontal-circle,
+.app-navbar-container .mdi.mdi-account-multiple {
+    font-size: var(--ico-size-l);
+}
+
+.app-navbar-container .fas.fa-project-diagram,
+.app-navbar-container .fas.fa-robot,
+.app-navbar-container .fas.fa-id-card {
+    margin-bottom: 0;
+}
+
+.app-navbar-container .app-navbar-menu {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    align-items: flex-start;
+}
+
+.app-navbar-container .app-menu-item .app-submenu {
+    padding: 1rem 1rem 0.5rem 1rem;
+}
+
+.app-navbar-container .app-menu-item .app-submenu .nav-submenu>li:not(last-child) {
+    margin-bottom: 0.75rem;
+}
+
+.app-navbar-container.collapsed-menu .app-navbar-menu {
+    padding-right: 0;
+    border-right: 0;
+    transition: padding-right 0.5s ease-in, border-right 0.5s ease-in;
+}
+
+.app-navbar-container .app-navbar-menu a {
+    display: flex;
+    align-items: center;
+}
+
+.app-navbar-menu .menu-icon {
+    display: block;
+    padding: 0 1rem;
+    width: 100%;
+}
+
+li.nav-item {
+    color: #ffffff;
+    opacity: 0.85;
+}
+
+.app-navbar-container li.nav-item a {
+    color: #ffffff;
+}
+
+.app-navbar-container li.nav-item a:hover {
+    color: #ffffff;
+    transform: translateX(2px);
+}
+
+li.nav-item.active {
+    opacity: 1;
+}
+
+.app-navbar-menu-wrapper {
+    display: flex;
+    gap: 1rem;
+    width: 100%;
+}
+
+.app-navbar-links ul {
+    list-style: none;
+}
+
+.app-navbar-links .submenu-link-items {
+    padding-left: 0;
+}
+
+.app-navbar-links .submenu-link-items>li:not(:last-child) {
+    margin-bottom: 1rem;
+}
+
+.app-navbar-container .active-menu-item i,
+.app-navbar-container li.nav-item:hover {
+    opacity: 1;
+}
+
+.navbar-link {
+    color: #fff;
+}
+
+.navbar-link a {
+    padding-left: 0.75rem;
+}
+
+.app-navbar-logo-wrapper .logo-default,
+.app-navbar-logo-wrapper .logo-small {
+    object-fit: contain;
+}
+
+.app-navbar-logo-wrapper {
+    min-height: 44px;
+}
+
+.app-navbar-logo-wrapper.logo-desktop .logo-default,
+.app-navbar-logo-wrapper.logo-desktop img {
+    max-width: 100px;
+    max-height: 44px;
+}
+
+.app-navbar-logo-wrapper.logo-desktop .logo-small {
+    max-width: 28px;
+    max-height: 28px;
+}
+
+.app-navbar-logo-wrapper.logo-mobile .logo-small {
+    max-width: 30px;
+    max-height: 30px;
+}
+
+.app-navbar-logo-wrapper.logo-mobile img {
+    max-height: 40px;
+    max-width: 80px;
+}
+
+.app-navbar-container .app-navbar-menu .submenu-link i {
+    position: relative;
+}
+
+.app-navbar-container i {
+    opacity: 0.5;
+}
+
+.app-navbar-container .active-icon i {
+    opacity: 1;
+}
+
+footer {
+    z-index: -1;
+}
+
+@keyframes slide-in {
+    from {
+        left: -100%;
+    }
+
+    to {
+        left: 0;
+    }
+}
+
+@keyframes slide-out {
+    from {
+        left: 0;
+    }
+
+    to {
+        left: -100%;
+    }
+}
+
+@media (max-width: 992px) {
+    :root {
+        --ico-size-s: 18px;
+        --ico-size-l: 24px;
+    }
+
+    .app-navbar-container {
+        display: flex;
+        flex-direction: column;
+        position: absolute !important;
+        top: 65px;
+        left: 0;
+        z-index: 100;
+        min-height: unset;
+        max-width: 120px;
+        min-width: unset;
+    }
+
+    .topbar-badge span {
+        display: none;
+    }
+
+    .badges-wrapper {
+        padding: 0.5rem;
+        text-align: center;
+    }
+
+    .app-navbar-container.collapsed-menu {
+        position: absolute;
+        left: -100%;
+        animation: slide-out 0.5s ease-in-out forwards;
+    }
+
+    .app-navbar-container.active-menu {
+        animation: slide-in 0.5s ease-in-out forwards;
+    }
+
+    /* .app-navbar-container .menu-icon {
+        min-height: 30px !important;
+    }
+    .app-navbar-menu h6,
+    .app-navbar-menu a {
+        font-size: 0.8rem;
+    }
+
+    .app-navbar-container .app-menu-item .app-submenu {
+        padding: 0.5rem 0.5rem 0.1rem 0.5rem;
+    } */
+    .footer {
+        position: initial;
+        margin: 0;
+    }
+
+    body.enlarge-menu .page-wrapper {
+        min-height: unset !important;
+    }
+}
+
+/* --- Sidebar credits balance (bottom of the main menu) ------------------- */
+.app-navbar-container .app-menu-credits {
+    margin-top: auto;                 /* pin to the bottom of the flex column */
+    width: 100%;
+    padding: 0.75rem 0.9rem 1rem;
+}
+
+.app-navbar-container .app-menu-credits-box {
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 12px;
+    text-align: center;
+    overflow: hidden;
+}
+
+.app-navbar-container .app-menu-credits-box.is-low {
+    border-color: rgba(224, 168, 0, 0.55);
+    background: rgba(224, 168, 0, 0.10);
+}
+
+/* critical/urgent/zero escalate from amber to red — the balance is the only
+   thing in the sidebar that changes colour, so it has to earn the attention */
+.app-navbar-container .app-menu-credits-box.is-critical {
+    border-color: rgba(240, 130, 40, 0.60);
+    background: rgba(240, 130, 40, 0.12);
+}
+
+.app-navbar-container .app-menu-credits-box.is-urgent,
+.app-navbar-container .app-menu-credits-box.is-zero {
+    border-color: rgba(229, 77, 77, 0.62);
+    background: rgba(229, 77, 77, 0.13);
+}
+
+/* Balance — the whole area is one click target to buy more */
+.app-navbar-container .app-navbar-menu a.app-menu-credits-main {
+    display: block;
+    padding: 0.7rem 0.5rem 0.55rem;
+    text-decoration: none;
+    transition: background 0.15s ease-in;
+}
+
+.app-navbar-container .app-menu-credits-main:hover {
+    background: rgba(255, 255, 255, 0.06);
+}
+
+.app-navbar-container .app-menu-credits-value {
+    display: block;
+    font-size: 1.15rem;
+    font-weight: 600;
+    line-height: 1.2;
+    color: #ffffff;
+}
+
+.app-navbar-container .app-menu-credits-value .mdi {
+    font-size: 1rem;
+    margin-right: 0.3rem;
+    opacity: 0.9;
+}
+
+.app-menu-credits-box.is-low .app-menu-credits-value,
+.app-menu-credits-box.is-low .app-menu-credits-value .mdi {
+    color: #ffc94d;
+}
+
+.app-menu-credits-box.is-critical .app-menu-credits-value,
+.app-menu-credits-box.is-critical .app-menu-credits-value .mdi {
+    color: #ffab5e;
+}
+
+.app-menu-credits-box.is-urgent .app-menu-credits-value,
+.app-menu-credits-box.is-urgent .app-menu-credits-value .mdi,
+.app-menu-credits-box.is-zero .app-menu-credits-value,
+.app-menu-credits-box.is-zero .app-menu-credits-value .mdi {
+    color: #ff8f8f;
+}
+
+/* Where the balance came from / when it returns. Sits on the full text colour
+   at reduced size rather than low opacity — stacking opacity on an already
+   muted sidebar colour is what made previous sub-labels unreadable. */
+.app-navbar-container .app-menu-credits-split {
+    padding: 0 0.5rem 0.55rem;
+    font-size: 0.64rem;
+    line-height: 1.35;
+    letter-spacing: 0.01em;
+    text-align: center;
+    color: #ffffff;
+    opacity: 0.72;
+}
+
+.app-navbar-container .app-menu-credits-split:empty {
+    display: none;
+}
+
+.app-navbar-container .app-menu-credits-label {
+    display: block;
+    margin-top: 0.1rem;
+    font-size: 0.68rem;
+    font-weight: 500;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #ffffff;
+    opacity: 0.7;
+}
+
+/* Usage — separated by a hairline, reads as the secondary action */
+.app-navbar-container .app-navbar-menu a.app-menu-credits-usage {
+    display: block;
+    justify-content: center;
+    padding: 0.45rem 0.5rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    font-size: 0.8rem;
+    text-align: center;
+    color: #ffffff !important;
+    opacity: 0.85;
+    text-decoration: none;
+    transition: background 0.15s ease-in, opacity 0.15s ease-in;
+}
+
+.app-navbar-container .app-menu-credits-usage:hover {
+    opacity: 1;
+    background: rgba(255, 255, 255, 0.06);
+    text-decoration: underline;
+}
+
+.page-title-box {
+    padding: 1rem 0 !important;
+}
+
+.logo-mobile {
+    display: none !important;
+}
+
+@media (max-width: 992px) {
+    .logo-desktop {
+        display: none !important;
+    }
+
+    .logo-mobile {
+        display: flex !important;
+    }
+}
+
+
+/*********** new top bar ************/
+
+.app-topbar-container {
+    display: flex;
+    justify-content: space-between;
+    background: #fff;
+    padding: 0.875rem 1.5rem;
+}
+
+.app-topbar-container .nav-user-name {
+    color: #333333;
+}
+
+.app-topbar-container ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+}
+
+.app-topbar-container ul li {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100%;
+}
+
+.app-topbar-container ul:nth-child(1) {
+    gap: 0.5rem;
+}
+
+.app-topbar-container ul:nth-child(2) {
+    gap: 1rem;
+}
+
+.app-topbar-container .badge,
+.app-topbar-container .nav-link,
+.app-topbar-container .mt-3,
+.app-topbar-container .my-3,
+.app-topbar-containe .ml-1,
+.app-topbar-containe .mx-1 {
+    margin: 0 !important;
+}
+
+.app-topbar-container .nav-link {
+    padding: 0;
+}
+
+.app-topbar-container .mdi.mdi-menu {
+    font-size: 22px;
+    cursor: pointer;
+    color: #333333;
+}
+
+@media (max-width: 992px) {
+    .app-topbar-container {
+        display: flex;
+        justify-content: space-between;
+        background: #fff;
+        padding: 0 0.5rem;
+    }
+}
+
+.app-topbar-container .dropdown-menu {
+    border-radius: 0.75rem;
+    box-shadow: none;
+    z-index: 10000;
+}
+
+.app-topbar-container .dropdown-menu i {
+    margin-right: 1rem;
+    font-size: 16px;
+}
+
+.app-topbar-container .fas.fa-bell {
+    font-size: 18px;
+}
+
+
+/****** scrollbar *******/
+
+
+/* Firefox */
+
+
+/* html {
+    scrollbar-width: 20px !important;
+    scrollbar-color: #d4d4d4 #edf0f5 !important;
+} */
+
+html {
+    scrollbar-width: thin !important;
+}
+
+::-webkit-scrollbar {
+    width: 8px !important;
+    height: 8px !important;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent !important;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #d4d4d4 !important;
+    border-radius: 10px !important;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #c1c1c1 !important;
+}
+
+
+/******************** bot automation - widget ***********************/
+
+#app-widget .page-content-tab {
+    width: unset;
+}
+
+
+/******************** standardization ***********************/
+
+:root {
+    --main-color: #edf0f5;
+    --bg-color-primary: #edf0f5;
+    --button-save-color: #506ee4;
+    --button-cancel-color: #6b6d75;   /* was #96989e — 2.88:1 behind white text */
+    --button-alt-color: #33ae93;
+    --button-alert-color: #ff9f43;
+    --title-color: #303e67;
+    --color-1: #506ee4;
+    --color-2: #33ae93;
+}
+
+.app-btn {
+    font-weight: 400;
+    text-align: center;
+    padding: 0.375rem 0.75rem;
+    font-size: 0.845rem;
+}
+
+.btn.btn-primary,
+.app-btn-save {
+    background-color: #506ee4;
+}
+
+.btn.btn-secondary,
+.app-btn-cancel {
+    background-color: #6b6d75;
+    color: #fff;
+}
+
+/* Contextual fills carry white label text, so the background has to be dark
+   enough to read against it. The vendored bootstrap build ships mid-tone
+   fills (#2ddab5 success, #9ba7ca info, #ff9f43 warning) that leave white
+   text at ~1.8:1 — unreadable in both light and dark mode. The values below
+   are the same hues taken down to at least 4.5:1 (WCAG AA). */
+
+.btn.btn-success {
+    background-color: #157f68;
+    color: #fff;
+}
+
+.btn.btn-info {
+    background-color: #5a6b9e;
+    color: #fff;
+}
+
+.btn.btn-danger {
+    background-color: #dc3545;
+}
+
+/* Amber can't reach AA behind white text without turning brown, so the
+   warning fill keeps its hue and flips to dark text instead. */
+.btn.btn-warning,
+.app-btn-alert {
+    background-color: #e0a800;
+}
+
+.btn.btn-warning {
+    color: #3d2b00;
+}
+
+.app-btn-alert {
+    border: 1px solid var(--button-alert-color);
+    background-color: transparent;
+    color: var(--button-alert-color);
+}
+
+
+/* badge */
+
+.badge.badge-secondary {
+    background-color: #6b6d75;
+    color: #fff;
+}
+
+/* Badges are small text, so they need the AA fills even more than the
+   alerts and buttons do. Same hues, same targets. */
+
+.badge.badge-success {
+    background-color: #157f68;
+    color: #fff;
+}
+
+.badge.badge-info {
+    background-color: #5a6b9e;
+    color: #fff;
+}
+
+.badge.badge-warning {
+    background-color: #e0a800;
+    color: #3d2b00;
+}
+
+.badge.badge-danger {
+    background-color: #cf3742;
+    color: #fff;
+}
+
+@media (max-width: 992px) {
+
+    /* .card {
+        border-radius: 0 !important;
+        padding: 0;
+        margin: 0;
+    } */
+    .container-fluid,
+    .container-lg,
+    .container-md,
+    .container-sm,
+    .container-xl {
+        padding: 0;
+    }
+
+    /* .page-content-tab {
+        padding: 0 !important;
+        margin: 0 !important;
+    } */
+    .card-footer.card-info-actions .d-flex.justify-content-between {
+        justify-content: center !important;
+        gap: 1rem;
+    }
+    
+}
+
+
+/*********** modal messaging(no agendamento de mensagens) ************/
+
+#modal-messaging .wrapper-whatsapp-selects {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+#modal-messaging .whatsapp-btn-add-new-message {
+    border: 0;
+    height: max-content;
+    border-radius: 0.25rem;
+    display: inline;
+    width: 100%;
+}
+
+#modal-messaging .whatsapp-messages {
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+}
+
+#modal-messaging .whatsapp-messages-type {
+    width: 50%;
+}
+
+#modal-messaging .whatsapp-messages-type select,
+#modal-messaging .whatsapp-messages select {
+    width: 100%;
+    height: 100%;
+}
+
+#modal-messaging .whatsapp-messages-and-messages-type {
+    gap: 0.5rem;
+}
+
+.whatsapp-templates-buttons-wrapper .whatsapp-messages-type-button {
+    border: none;
+}
+
+.whatsapp-templates-buttons-wrapper {
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    display: flex;
+}
+
+#modal-messaging .whatsapp-messages.col-md-6 {
+    padding-left: 0;
+}
+
+#modal-messaging .whatsapp-templates-messages-and-messages-type {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+
+#modal-messaging .whatsapp-messages-audio {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+#modal-messaging .whatsapp-messages-audio-image-video-text button {
+    background-color: #dedede;
+    padding: 0 0.5rem;
+    border: 0;
+}
+
+#modal-messaging .wrapper-whatsapp-selects i {
+    font-size: 24px;
+}
+
+#modal-messaging button i.mdi-record {
+    color: red;
+}
+
+#modal-messaging .whatsapp-messages-audio #audioFileInput::placeholder {
+    display: none;
+}
+
+#modal-messaging .whatsapp-messages-video-player-buttons {
+    display: flex;
+    gap: 1rem;
+}
+
+#modal-messaging .whatsapp-single-media-wrapper {
+    position: relative;
+    width: max-content;
+}
+
+#modal-messaging .whatsapp-btn-remove-media {
+    top: 0.25rem;
+}
+
+#modal-messaging #customVideoPreviewContainer,
+#modal-messaging #imagePreviewContainer {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    /* Colunas de tamanho mínimo de 200px e se ajustam conforme necessário */
+}
+
+#modal-messaging #whatsappInputLabel {
+    margin: 2px;
+    cursor: pointer;
+    background-color: #dedede;
+    /* Cor de fundo do botão (cinza) */
+    color: #000;
+    /* Cor do texto do botão (preto) */
+    display: inline-block;
+    padding: 8px 16px;
+}
+
+#modal-messaging .whatsapp-messages-image {
+    display: flex;
+    gap: 1rem;
+}
+
+#modal-messaging .whatsapp-messages-buttons {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 12px;
+}
+
+#modal-messaging .whatsapp-single-media-wrapper {
+    position: relative;
+}
+
+#modal-messaging .button-container {
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+
+#modal-messaging .image-wrapper {
+    position: relative;
+}
+
+#modal-messaging .whatsapp-btn-remove-media {
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+
+
+#modal-messaging .whatsapp-messages-wrapper {
+    flex: 4;
+}
+
+#modal-messaging .whatsapp-messages-buttons-wrapper,
+#modal-messaging .whatsapp-messages-list-wrapper ul {
+    flex: 1;
+    display: flex;
+    gap: 0.5rem;
+}
+
+#modal-messaging .whatsapp-messages-list-wrapper ul {
+    width: 100%;
+}
+
+
+#modal-messaging .whatsapp-messages-list-wrapper ul li {
+    color: #333;
+    border: 1px solid var(--bg-color-primary);
+    background-color: #fff;
+    cursor: grab;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#modal-messaging .whatsapp-messages-button-delete {
+    display: inline-block;
+}
+
+#modal-messaging .whatsapp-messages-buttons-wrapper button {
+    border: none;
+    cursor: pointer;
+    text-align: left;
+}
+
+#modal-messaging .whatsapp-messages-list-button-remove button {
+    background-color: transparent;
+    border: none;
+}
+
+#modal-messaging .whatsapp-messages-list-button-remove span.mdi-minus-circle {
+    color: gray;
+}
+
+#modal-messaging .whatsapp-messages-type-button,
+#modal-messaging .whatsapp-messages-list-wrapper ul li {
+    border-radius: 0.5rem;
+    padding: .375rem .75rem;
+}
+
+
+#modal-messaging .whatsapp-messages-list-wrapper ul .list-group-item.selected-message {
+    background-color: #fafaf6;
+}
+
+
+#modal-messaging .messages-filters-icon {
+    margin-right: 0.5rem;
+    color: #6FBDF2;
+}
+
+#modal-messaging .messages-filter-inactive {
+    color: #6FBDF2;
+}
+
+#modal-messaging .messages-title {
+    color: #000444;
+    font-weight: 600;
+}
+
+#modal-messaging .messages-filter-and-date-wrapper {
+    display: flex;
+    gap: 1rem;
+}
+
+#modal-messaging .messages-filter-wrapper,
+#modal-messaging .messages-time-date-to-send-wrapper {
+    flex: 1;
+}
+
+#modal-messaging .messages-time-date-to-send-wrapper div {
+    padding-left: 0;
+}
+
+
+#modal-messaging .icon-calendar-wrapper {
+    padding-bottom: 0;
+}
+
+#modal-messaging .whatsapp-messages-type-button {
+    background-color: var(--bg-color-primary);
+    color: #333;
+    transition: transform 0.1s ease;
+}
+
+#modal-messaging .whatsapp-messages-type-button:active {
+    transform: scale(0.95);
+}
+
+
+#modal-messaging #containerQuill .ql-toolbar {
+    border-top-left-radius: 0.5rem;
+    border-top-right-radius: 0.5rem;
+}
+
+#modal-messaging #containerQuill .ql-container,
+#modal-messaging .note-resizebar {
+    border-bottom-left-radius: 0.5rem;
+    border-bottom-right-radius: 0.5rem;
+}
+
+#modal-messaging #typeTemplate,
+#modal-messaging .note-editing-area {
+    border-radius: 0.5rem;
+}
+
+#modal-messaging .note-editing-area {
+    background-color: transparent !important;
+}
+
+#modal-messaging .note-handle {
+    border: 0;
+}
+
+@media screen and (max-width: 550px) {
+
+    #modal-messaging #customVideoPreview,
+    #modal-messaging #imagePreview {
+        width: 280px;
+        height: 200px;
+    }
+}
+
+#modal-messaging .dropdown-multi-select {
+    padding: 10px;
+    width: 100%;
+    max-height: 300px;
+    overflow-x: hidden;
+    overflow-y: auto !important;
+}
+
+#modal-messaging .note-editable li {
+    list-style: unset;
+}
+
+#modal-messaging .whatsapp-messages-audio-image-video-text {
+    align-items: center;
+    justify-content: center;
+}
+
+#modal-messaging .selected-message {
+    background-color: #506ee4;
+}
+
+@media (max-width: 768px) {
+    #modal-messaging .whatsapp-messages {
+        width: 100%;
+    }
+
+    #modal-messaging .whatsapp-messages-type {
+        width: 100%;
+    }
+
+    #modal-messaging .messages-filter-and-date-wrapper {
+        flex-direction: column;
+    }
+
+    #modal-messaging .whatsapp-messages-and-messages-type {
+        flex-direction: column-reverse;
+    }
+
+    #modal-messaging .whatsapp-messages-buttons-wrapper {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    #modal-messaging .whatsapp-messages-buttons-wrapper button {
+        font-size: 12px;
+    }
+
+
+}
+/* Mobile: hide the Create-with-AI and Upgrade buttons in the topbar — they
+   crowd the header and truncate (AI creation remains reachable via the
+   AI Builder menu entry; plan upgrade at /plan-presentation). */
+@media (max-width: 767.98px) {
+    .app-topbar-container .btn-upg {
+        display: none !important;
+    }
+}

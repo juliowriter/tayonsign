@@ -1,0 +1,95 @@
+/* ==========================================================================
+   TayonSign: base layer on top of stock Bootstrap 4.4.1.
+   Sets the type scale, neutral palette, control sizes and the page frame.
+   Load order: bootstrap, base.css, app-new-layout.css, app-dark-theme.css, simplesign.css.
+   ========================================================================== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap');
+
+:root {
+    --base-ink: #303e67;
+    --base-ink-soft: #656d9a;
+    --base-line: #e8ebf3;
+    --base-fill: #f1f5fa;
+    --base-text-size: 0.845rem;
+}
+
+/* ---- Type ---------------------------------------------------------------- */
+body {
+    position: relative;
+    overflow-x: hidden;
+    color: var(--base-ink);
+    background-color: #edf0f5;
+    font: 400 var(--base-text-size)/1.5 'Poppins', sans-serif;
+    letter-spacing: 0.1px;
+}
+h1, h2, h3, h4, h5, h6 { margin: 10px 0; color: var(--base-ink); }
+h1 { font-size: 2.25rem; line-height: 1.2; }
+h2 { font-size: 1.875rem; line-height: 1.17; }
+h3 { font-size: 1.5rem; line-height: 1.25; }
+h4 { font-size: 1.125rem; line-height: 1.22; }
+h5 { font-size: 0.9375rem; line-height: 1.5; }
+h6 { font-size: var(--base-text-size); }
+p { font-family: 'Roboto', sans-serif; font-size: var(--base-text-size); line-height: 1.6; }
+small, .small { font-size: 86%; }
+a, a:hover { text-decoration: none; }
+label { color: var(--base-ink-soft); font-size: 13px; }
+dt { font-weight: 600; }
+
+/* Keyboard users get a visible ring; mouse clicks do not. */
+:focus:not(:focus-visible) { outline: 0; }
+
+/* ---- Controls ------------------------------------------------------------ */
+.btn, .form-control, .input-group-text, .custom-select { font-size: var(--base-text-size); }
+.btn, .form-control, .input-group-text { line-height: 1.8; }
+.btn { color: var(--base-ink); }
+.btn-sm, .form-control-sm, .input-group-sm > .form-control, .input-group-sm > .input-group-append > .btn { font-size: 0.75rem; }
+.btn-lg { font-size: 1.05rem; line-height: 1.5; }
+.btn-link:hover { text-decoration: none; }
+.btn-round { border-radius: 999px; }
+.btn-gradient-primary { border: 0; }
+.form-group { margin-bottom: 20px; }
+.form-control, .custom-select { color: var(--base-ink); border-color: var(--base-line); }
+.form-control { height: calc(1.8em + 0.75rem + 2px); }
+textarea.form-control, select.form-control[multiple] { height: auto; }
+.form-control-sm, .input-group-sm > .form-control { height: calc(2em + 0.5rem + 2px); line-height: 2; }
+.form-control:focus, .custom-select:focus { color: var(--base-ink); box-shadow: none; }
+.input-group-text { color: var(--base-ink); background-color: var(--base-fill); border-color: var(--base-line); }
+.custom-select { height: 38px; font-size: 13px; }
+.custom-control-label { padding-top: 2px; }
+
+/* ---- Components ---------------------------------------------------------- */
+.card { margin-bottom: 24px; border: 0; box-shadow: 0 1px 4px rgba(20, 24, 45, 0.1); }
+.card-header { border-bottom: 0; }
+.alert { border: 0; }
+.badge { font-size: 11px; font-weight: 400; line-height: 10px; }
+.badge-soft-primary { color: #4f46e5; background-color: rgba(99, 102, 241, 0.15); }
+.dropdown-menu { margin: 0; }
+.dropdown-toggle::after { display: none; } /* the views draw their own chevron */
+.dropdown-item { padding: 6px 24px; }
+.table th { font-weight: 500; }
+.table th, .table td { vertical-align: middle; border-color: #eaf0f7; }
+
+/* ---- App frame: sidebar + (topbar over content) -------------------------- */
+.page-wrapper { display: flex; }
+.page-content-tab { position: relative; width: 100%; min-height: 100vh; }
+
+/* ---- Sign-in, sign-up and reset pages ------------------------------------ */
+.accountbg { background: linear-gradient(140deg, #eef1ff 0%, #dfe4fb 55%, #cfd6f6 100%); }
+.auth-page { position: relative; max-width: 460px; margin: 0 auto; }
+.auth-form .form-control { padding-right: 40px; }
+.auth-form .auth-form-icon {
+    position: absolute;
+    top: 3px;
+    right: 3px;
+    z-index: 100;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    line-height: 34px;
+    text-align: center;
+}
+
+@media (max-width: 767.98px) {
+    .hidden-sm { display: none; }
+    .auth-card { margin-top: 34px; }
+}
